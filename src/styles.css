@@ -63,10 +63,9 @@
 
 @layer components {
   .container-x { @apply mx-auto w-full max-w-7xl px-6 lg:px-10; }
-  .btn { @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium tracking-wide transition-all duration-200 rounded-sm; }
-  .btn-primary { @apply btn bg-primary text-primary-foreground hover:bg-emerald; }
-  .btn-gold { @apply btn bg-gold text-primary hover:opacity-90; }
-  .btn-outline { @apply btn border border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium tracking-wide rounded-sm transition-all duration-200 bg-primary text-primary-foreground hover:bg-emerald; }
+  .btn-gold { @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium tracking-wide rounded-sm transition-all duration-200 bg-gold text-primary hover:opacity-90; }
+  .btn-outline { @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium tracking-wide rounded-sm transition-all duration-200 border border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground; }
   .eyebrow { @apply text-[11px] uppercase tracking-[0.22em] text-emerald font-semibold; }
   .rule { @apply h-px w-12 bg-emerald inline-block align-middle mr-3; }
 }
