@@ -18,7 +18,7 @@ function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="font-serif text-7xl text-foreground">404</h1>
+        <h1 className="font-display text-7xl text-foreground">404</h1>
         <p className="mt-3 text-sm text-muted-foreground">The page you're looking for couldn't be found.</p>
         <Link to="/" className="btn-primary mt-6">Return home</Link>
       </div>
@@ -32,7 +32,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="font-serif text-3xl">Something went wrong</h1>
+        <h1 className="font-display text-3xl">Something went wrong</h1>
         <p className="mt-2 text-sm text-muted-foreground">Please try again or head back home.</p>
         <div className="mt-6 flex gap-2 justify-center">
           <button onClick={() => { router.invalidate(); reset(); }} className="btn-primary">Try again</button>
