@@ -1,0 +1,103 @@
+{
+  "org": {
+    "fullName": "HQ NAE Sappers Cooperative Multipurpose Society",
+    "shortName": "Sappers Cooperative",
+    "tagline": "Collective Effort, Shared Success",
+    "founded": 2018,
+    "address": "Bonny Cantonment, Victoria Island, Lagos",
+    "email": "sapperscooperative2018@gmail.com",
+    "phone": "+234 706 488 3063",
+    "memberPortal": "https://member.sappersapi.com/"
+  },
+  "nav": [
+    { "label": "Home", "to": "/" },
+    { "label": "About", "to": "/about" },
+    { "label": "What We Do", "to": "/what-we-do" },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "hero": {
+    "eyebrow": "Est. 2018 · Nigerian Army Engineers",
+    "headline": "Collective Effort,\nShared Success.",
+    "subhead": "A trusted cooperative fintech empowering personnel with savings, loans, and financial discipline — built on the integrity of the Sappers.",
+    "primaryCta": { "label": "Open a Member Account", "href": "https://member.sappersapi.com/" },
+    "secondaryCta": { "label": "Explore Services", "href": "/what-we-do" }
+  },
+  "stats": [
+    { "label": "Members Worldwide", "value": "25,000+" },
+    { "label": "Personnel Helped", "value": "12,400+" },
+    { "label": "Funds Disbursed", "value": "₦4.2B+" },
+    { "label": "Active Members", "value": "8,900" }
+  ],
+  "impact": {
+    "heading": "Our Impact",
+    "subhead": "We've improved the lives of over 25,000 members through direct cooperative practice.",
+    "body": "Our cooperative is committed to empowering personnel, strengthening families, and building a future where every member can thrive — financially and socially."
+  },
+  "pillars": [
+    { "title": "We Find & Fund", "desc": "We identify opportunities and provide the financial support members need to reach their goals — personal, business, or community." },
+    { "title": "We Educate", "desc": "Financial knowledge and practical guidance that empower members to make informed, disciplined decisions." },
+    { "title": "We Provide Care", "desc": "Welfare programs and guidance that support members' personal, financial, and community life." },
+    { "title": "We Consult", "desc": "Expert advice to help members optimize resources and achieve personal and financial goals." },
+    { "title": "We Build Schools", "desc": "Safe, supportive learning environments for the children of personnel and surrounding communities." },
+    { "title": "We Strengthen", "desc": "Building resilience and unity that drive sustainable growth across the cooperative." }
+  ],
+  "values": [
+    { "title": "Transparency & Integrity", "desc": "Honesty, accountability, and ethical practice in everything we do." },
+    { "title": "Personal Growth", "desc": "Supporting professional and personal development of every member." },
+    { "title": "Financial Well-being", "desc": "Stability and security through disciplined savings and fair lending." }
+  ],
+  "leadership": {
+    "commander": {
+      "name": "Major General ST Shafaru",
+      "role": "Commander, Corps of Engineers",
+      "credentials": "GSS fdc fwc(+) psc(+) FCM MPhil MA B Engr SEF",
+      "image": "commander_image.jpeg"
+    },
+    "president": {
+      "name": "Col M Alkali",
+      "role": "Current President",
+      "tenure": "Incumbent",
+      "image": "president_image.jpg"
+    },
+    "operationsManager": {
+      "name": "Major OD Ekpenisi",
+      "role": "Operations Manager",
+      "tenure": "2018 – Present",
+      "image": "operation-manager-image.jpeg"
+    }
+  },
+  "pastPresidents": [
+    { "name": "Maj Gen KO Ukandu", "tenure": "2018", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-22-at-8.51.54-PM-2.jpeg" },
+    { "name": "Maj Gen IE Ekpenyong", "tenure": "2019 – 2020", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-9.59.45-AM.jpeg" },
+    { "name": "Brig Gen SO Sadiq", "tenure": "2020 – 2021", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-17-at-7.53.03-PM.jpeg" },
+    { "name": "Col BU Ugbuji", "tenure": "2021", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-6.41.19-PM.jpeg" },
+    { "name": "Col IF Agba", "tenure": "2021 – 2023", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-20-at-8.53.57-AM.jpeg" },
+    { "name": "Col AS Aruleba", "tenure": "2023", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-3.06.08-PM-1.jpeg" },
+    { "name": "Col OG Efeovbokhan", "tenure": "2023 – 2024", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-22-at-8.51.26-PM.jpeg" }
+  ],
+  "boardGallery": [
+    "events-meeting-about-us.jpeg",
+    "event-speaker-about-us.jpeg",
+    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.12-AM.jpeg",
+    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.12-AM-1.jpeg",
+    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM.jpeg",
+    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM-1.jpeg",
+    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM-2.jpeg",
+    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM-3.jpeg"
+  ],
+  "about": {
+    "who": {
+      "heading": "Who We Are",
+      "vision": "To be a trusted and leading cooperative society that fosters financial empowerment, unity, and prosperity for all members.",
+      "body": "Sappers Multipurpose Cooperative Society is a member-owned cooperative dedicated to supporting personnel through savings, loans, and financial services. We empower our members to achieve financial stability, personal growth, and long-term security."
+    },
+    "mission": "To provide accessible savings and loan services, promote financial discipline, and create opportunities that improve the welfare and economic well-being of our members.",
+    "vision": "To become a premier cooperative society recognized for empowering members financially, fostering a culture of savings and investment, and improving overall quality of life through sustainable, impactful initiatives."
+  },
+  "cta": {
+    "label": "Become a Member",
+    "heading": "Save with discipline. Borrow with dignity.",
+    "sub": "Join thousands of personnel building a stronger financial future together.",
+    "button": { "label": "Apply for Membership", "href": "https://member.sappersapi.com/" }
+  }
+}
