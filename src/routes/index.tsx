@@ -149,8 +149,6 @@ function Home() {
         </div>
       </section>
 
-      <MobileAppSection />
-
       {/* LEADERSHIP */}
       <section className="container-x py-20 md:py-28">
         <div className="eyebrow"><span className="rule" />Command & Leadership</div>
@@ -171,6 +169,8 @@ function Home() {
           ))}
         </div>
       </section>
+
+      <MobileAppSection />
     </>
   );
 }

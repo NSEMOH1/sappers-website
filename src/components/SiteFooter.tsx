@@ -92,6 +92,7 @@ export function SiteFooter() {
       <div className="border-t border-border">
         <div className="container-x py-5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-muted-foreground">
           <span>© {new Date().getFullYear()} {site.org.shortName}. All rights reserved.</span>
+           <span>Powered by <a href="https://www.debihost.com" className="font-black text-red-500 hover:text-red-600 transition-colors">DebiHost</a></span>
           <span>Cooperative Fintech · Built on trust since {site.org.founded}</span>
         </div>
       </div>
