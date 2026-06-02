@@ -3,18 +3,15 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import site from "@/data/site.json";
 
+import logo from "@/assets/sappers-logo.svg";
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-md">
       <div className="container-x flex h-16 items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
-          <span
-            className="grid h-10 w-10 place-items-center rounded-xl text-primary-foreground font-display text-lg font-bold"
-            style={{ background: "var(--gradient-emerald)" }}
-          >
-            S
-          </span>
+          <img src={logo} alt="Sappers Cooperative" className="h-11 w-11 object-contain" />
           <span className="flex flex-col leading-tight">
             <span className="font-display text-base font-semibold tracking-tight">Sappers Cooperative</span>
             <span className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">HQ NAE · Est. 2018</span>

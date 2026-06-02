@@ -5,9 +5,7 @@ import {
   Download,
 } from "lucide-react";
 import site from "@/data/site.json";
-
-const appImage = "@/assets/mobile-app-preview.png";
-
+import { img } from "@/lib/asset";
 
 export function MobileAppSection() {
   const device = useDeviceType();
@@ -38,7 +36,7 @@ export function MobileAppSection() {
                   href={site.mobileApp.ios.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl text-white font-semibold hover:scale-[1.02] transition shadow-[var(--shadow-elegant)]"
+                  className="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl text-white font-semibold hover:scale-[1.02] transition shadow-(--shadow-elegant)"
                   style={{ background: "var(--gradient-primary)" }}
                 >
                   <Download className="size-5" />
@@ -50,7 +48,7 @@ export function MobileAppSection() {
                   href={site.mobileApp.android.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl text-white font-semibold hover:scale-[1.02] transition shadow-[var(--shadow-elegant)]"
+                  className="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl text-white font-semibold hover:scale-[1.02] transition shadow-(--shadow-elegant)"
                   style={{ background: "var(--gradient-primary)" }}
                 >
                   <Download className="size-5" />
@@ -85,7 +83,7 @@ export function MobileAppSection() {
           <div className="relative flex justify-center">
             <div className="relative w-65 h-140 rounded-[2.5rem] border-8 border-foreground bg-background shadow-2xl overflow-hidden">
               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-28 h-6 bg-foreground rounded-b-2xl z-10" />
-              <img src={appImage} alt="Mobile app preview" className="absolute inset-0 w-full h-full object-cover" />
+              <img src={img('mobile-app-preview.png')} alt="Mobile app preview" className="absolute inset-0 w-full h-full object-cover" />
             </div>
           </div>
         </div>

@@ -25,7 +25,7 @@
   "stats": [
     { "label": "Members Worldwide", "value": "25,000+" },
     { "label": "Personnel Helped", "value": "12,400+" },
-    { "label": "Funds Disbursed", "value": "₦4.2B+" },
+    { "label": "Funds Disbursed", "value": "₦4.2M+" },
     { "label": "Active Members", "value": "8,900" }
   ],
   "impact": {
@@ -51,7 +51,7 @@
       "name": "Major General ST Shafaru",
       "role": "Commander, Corps of Engineers",
       "credentials": "GSS fdc fwc(+) psc(+) FCM MPhil MA B Engr SEF",
-      "image": "commander_image.jpeg"
+      "image": "/commander-image.jpeg"
     },
     "president": {
       "name": "Col M Alkali",
@@ -62,44 +62,51 @@
     "operationsManager": {
       "name": "Major OD Ekpenisi",
       "role": "Operations Manager",
-      "tenure": "2018 – Present",
+      "tenure": "2018 - Present",
       "image": "operation-manager-image.jpeg"
     }
   },
   "pastPresidents": [
-    { "name": "Maj Gen KO Ukandu", "tenure": "2018", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-22-at-8.51.54-PM-2.jpeg" },
-    { "name": "Maj Gen IE Ekpenyong", "tenure": "2019 – 2020", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-9.59.45-AM.jpeg" },
-    { "name": "Brig Gen SO Sadiq", "tenure": "2020 – 2021", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-17-at-7.53.03-PM.jpeg" },
-    { "name": "Col BU Ugbuji", "tenure": "2021", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-6.41.19-PM.jpeg" },
-    { "name": "Col IF Agba", "tenure": "2021 – 2023", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-20-at-8.53.57-AM.jpeg" },
-    { "name": "Col AS Aruleba", "tenure": "2023", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-3.06.08-PM-1.jpeg" },
-    { "name": "Col OG Efeovbokhan", "tenure": "2023 – 2024", "image": "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-22-at-8.51.26-PM.jpeg" }
+    { "name": "Maj Gen KO Ukandu", "tenure": "2018", "image": "past-president-ukandu.jpeg" },
+    { "name": "Maj Gen IE Ekpenyong", "tenure": "2019 – 2020", "image": "past-president-ekpenyong.jpeg" },
+    { "name": "Brig Gen SO Sadiq", "tenure": "2020 – 2021", "image": "past-president-sadiq.jpeg" },
+    { "name": "Col BU Ugbuji", "tenure": "2021", "image": "past-president-ugbuji.jpeg" },
+    { "name": "Col IF Agba", "tenure": "2021 – 2023", "image": "past-president-agba.jpeg" },
+    { "name": "Col AS Aruleba", "tenure": "2023", "image": "past-president-aruleba.jpeg" },
+    { "name": "Col OG Efeovbokhan", "tenure": "2023 – 2024", "image": "past-president-efeovbokhan.jpeg" }
   ],
   "boardGallery": [
     "events-meeting-about-us.jpeg",
     "event-speaker-about-us.jpeg",
-    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.12-AM.jpeg",
-    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.12-AM-1.jpeg",
-    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM.jpeg",
-    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM-1.jpeg",
-    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM-2.jpeg",
-    "https://sapperscooperative.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-9.09.13-AM-3.jpeg"
+    "board-meeting-1.jpg",
+    "board-meeting-2.jpg",
+    "board-meeting-3.jpg",
+    "board-meeting-4.jpg",
+    "board-meeting-5.jpg",
+    "board-meeting-6.jpg"
   ],
   "firstAGM": {
     "label": "First AGM",
     "heading": "First Annual General Meeting",
     "description": "Hosted at Bonny Cantonment under the patronage of the Commander Corps of Engineers, the maiden Sappers' Cooperative Annual General Meeting brought together officers, soldiers, and members to review the cooperative's progress, recognise contributors, and chart the course for shared financial growth.",
     "images": [
-      "PHOTO-2026-04-27-14-09-22.jpg",
-      "PHOTO-2026-04-27-14-09-24_3.jpg",
-      "PHOTO-2026-04-27-14-09-25.jpg",
-      "PHOTO-2026-04-27-14-09-25_2.jpg",
-      "PHOTO-2026-04-27-14-09-23_2.jpg",
-      "PHOTO-2026-04-27-14-09-24_4.jpg",
-      "PHOTO-2026-04-27-14-09-21_4.jpg",
-      "PHOTO-2026-04-27-14-09-24_2.jpg",
-      "PHOTO-2026-04-27-14-09-22_2.jpg",
-      "PHOTO-2026-04-27-14-09-23.jpg"
+      "agm-commander-address.jpg",
+      "agm-board-members.jpg",
+      "agm-group-photo.jpg",
+      "agm-question-and-answer.jpg",
+      "agm-registration.jpg",
+      "agm-secretary-report.jpg",
+      "agm-cross-section-of-members.jpg",
+      "agm-voting.jpg",
+      "agm-presentation.jpg",
+      "agm-speaker-2.jpg",
+      "agm-meeting-speaker-2.jpg",
+      "agm-meeting-speaker-4.jpg",
+      "agm-meeting-group-photo.jpg",
+      "agm-meeting-group-photo-1.jpg",
+      "agm-opening-prayer.jpg",
+      "agm-meeting-photo.jpg",
+      "agm-meeting-photo-1.jpg"
     ]
   },
   "about": {

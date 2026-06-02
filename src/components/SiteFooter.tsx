@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, MapPin, Phone, Mail } from "lucide-react";
 import site from "@/data/site.json";
+import logo from "@/assets/sappers-logo.svg";
 
 export function CTAStrip() {
   return (
@@ -42,12 +43,7 @@ export function SiteFooter() {
       <div className="container-x py-16 grid md:grid-cols-12 gap-10">
         <div className="md:col-span-5">
           <div className="flex items-center gap-3">
-            <span
-              className="grid h-10 w-10 place-items-center rounded-xl text-primary-foreground font-display text-lg font-bold"
-              style={{ background: "var(--gradient-emerald)" }}
-            >
-              S
-            </span>
+            <img src={logo} alt="Sappers Cooperative" className="h-11 w-11 object-contain" />
             <span className="font-display text-lg font-semibold">Sappers Cooperative</span>
           </div>
           <p className="mt-4 text-sm text-muted-foreground max-w-md leading-relaxed">

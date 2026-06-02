@@ -1,8 +1,7 @@
-// Resolve image references from site.json. Accepts either a full URL or
-// the filename of an uploaded asset pointer in src/assets/<file>.asset.json.
-const assetModules = import.meta.glob("../assets/*.asset.json", {
+const assetModules = import.meta.glob("@/assets/*.asset.json", {
   eager: true,
 }) as Record<string, { default: { url: string } }>;
+
 
 const byFilename = new Map<string, string>();
 for (const [path, mod] of Object.entries(assetModules)) {
@@ -10,7 +9,21 @@ for (const [path, mod] of Object.entries(assetModules)) {
   byFilename.set(filename, mod.default.url);
 }
 
+const imageModules = import.meta.glob<{ default: string }>(
+  "@/assets/*.{png,jpg,jpeg,gif,svg,webp,avif,ico,mp4}",
+  { eager: true }
+);
+
+const byDirectFilename = new Map<string, string>();
+for (const [path, mod] of Object.entries(imageModules)) {
+  const filename = path.split("/").pop()!;
+  byDirectFilename.set(filename, mod.default);
+}
+
 export function img(ref: string): string {
-  if (/^https?:\/\//.test(ref) || ref.startsWith("/")) return ref;
-  return byFilename.get(ref) ?? ref;
+  if (/^https?:\/\//.test(ref)) return ref;
+
+  if (ref.startsWith("/")) ref = ref.slice(1);
+
+  return byDirectFilename.get(ref) || byFilename.get(ref) || ref;
 }
