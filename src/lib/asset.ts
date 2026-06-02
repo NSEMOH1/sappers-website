@@ -23,7 +23,7 @@ for (const [path, mod] of Object.entries(imageModules)) {
 export function img(ref: string): string {
   if (/^https?:\/\//.test(ref)) return ref;
 
-  if (ref.startsWith("/")) ref = ref.slice(1);
+  if (ref && ref.startsWith("/")) ref = ref.slice(1);
 
   return byDirectFilename.get(ref) || byFilename.get(ref) || ref;
 }

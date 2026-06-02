@@ -111,12 +111,12 @@ function Home() {
           <p className="mt-6 text-muted-foreground leading-relaxed max-w-lg">{site.impact.body}</p>
           <Link to="/about" className="btn-outline mt-8">Read our story <ArrowRight className="h-4 w-4" /></Link>
         </div>
-        <div className="grid grid-cols-6 grid-rows-6 gap-3 aspect-square">
-          <img src={img(site.boardGallery[0])} alt="Cooperative meeting" className="col-span-4 row-span-4 w-full h-full object-cover rounded-2xl" />
-          <img src={img(site.boardGallery[1])} alt="Member address" className="col-span-2 row-span-3 w-full h-full object-cover rounded-2xl" />
-          <img src={img(site.leadership.operationsManager.image)} alt="Operations Manager" className="col-span-2 row-span-3 w-full h-full object-cover rounded-2xl" />
-          <img src={img(site.boardGallery[2])} alt="Event" className="col-span-3 row-span-2 w-full h-full object-cover rounded-2xl" />
-          <img src={img(site.boardGallery[3])} alt="Event" className="col-span-3 row-span-2 w-full h-full object-cover rounded-2xl" />
+        <div className="grid grid-cols-2 grid-rows-3 gap-3 aspect-square">
+          <img src={img(site.boardGallery[0])} alt="Cooperative meeting" className="col-span-1 row-span-3 w-full h-full object-cover rounded-lg" />
+          <img src={img(site.boardGallery[1])} alt="Member address" className="col-span-1 row-span-3 w-full h-full object-cover rounded-lg" />
+          {/* <img src={img(site.leadership.operationsManager.image)} alt="Operations Manager" className="col-span-2 row-span-3 w-full h-full object-cover rounded-2xl" /> */}
+          {/* <img src={img(site.boardGallery[2])} alt="Event" className="col-span-3 row-span-2 w-full h-full object-cover rounded-2xl" />
+          <img src={img(site.boardGallery[3])} alt="Event" className="col-span-3 row-span-2 w-full h-full object-cover rounded-2xl" /> */}
         </div>
       </section>
 

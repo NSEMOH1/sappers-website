@@ -103,7 +103,7 @@ function About() {
 
           <ZoomGrid
             items={site.boardGallery.map((src, i) => ({ src, alt: `Cooperative event ${i + 1}`, caption: "Board & Enrollment" }))}
-            className="mt-12"
+            className="mt-12 md:grid-cols-2!"
           />
 
           <div className="mt-20 md:mt-28">
