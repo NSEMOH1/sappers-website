@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Target, Eye } from "lucide-react";
+import { Target, Eye, X, ChevronLeft, ChevronRight } from "lucide-react";
+import { useState, useEffect, useCallback } from "react";
 import site from "@/data/site.json";
 import { img } from "@/lib/asset";
 
@@ -99,13 +100,138 @@ function About() {
         <div className="container-x py-20 md:py-28">
           <div className="eyebrow"><span className="rule" />Board & Enrollment</div>
           <h2 className="mt-4 text-4xl md:text-5xl">Moments from the cooperative.</h2>
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3">
-            {site.boardGallery.map((src, i) => (
-              <img key={i} src={img(src)} alt={`Cooperative event ${i + 1}`} className="w-full aspect-square object-cover rounded-2xl border border-border" />
-            ))}
+
+          <ZoomGrid
+            items={site.boardGallery.map((src, i) => ({ src, alt: `Cooperative event ${i + 1}`, caption: "Board & Enrollment" }))}
+            className="mt-12"
+          />
+
+          <div className="mt-20 md:mt-28">
+            <div className="eyebrow"><span className="rule" />{site.firstAGM.label}</div>
+            <h3 className="mt-4 font-display text-3xl md:text-4xl">{site.firstAGM.heading}</h3>
+            <p className="mt-4 max-w-3xl text-muted-foreground leading-relaxed">{site.firstAGM.description}</p>
+            <ZoomGrid
+              items={site.firstAGM.images.map((src, i) => ({
+                src,
+                alt: `${site.firstAGM.heading} — photo ${i + 1}`,
+                caption: "First AGM — First Annual General Meeting",
+              }))}
+              className="mt-10"
+            />
           </div>
         </div>
       </section>
+    </>
+  );
+}
+
+type ZoomItem = { src: string; alt: string; caption?: string };
+
+function ZoomGrid({ items, className = "" }: { items: ZoomItem[]; className?: string }) {
+  const [openIdx, setOpenIdx] = useState<number | null>(null);
+  const close = useCallback(() => setOpenIdx(null), []);
+  const prev = useCallback(
+    () => setOpenIdx((i) => (i === null ? i : (i - 1 + items.length) % items.length)),
+    [items.length],
+  );
+  const next = useCallback(
+    () => setOpenIdx((i) => (i === null ? i : (i + 1) % items.length)),
+    [items.length],
+  );
+
+  useEffect(() => {
+    if (openIdx === null) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") prev();
+      else if (e.key === "ArrowRight") next();
+    };
+    document.addEventListener("keydown", onKey);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [openIdx, close, prev, next]);
+
+  const active = openIdx !== null ? items[openIdx] : null;
+
+  return (
+    <>
+      <div className={`grid grid-cols-2 md:grid-cols-4 gap-3 ${className}`}>
+        {items.map((it, i) => (
+          <button
+            key={i}
+            type="button"
+            onClick={() => setOpenIdx(i)}
+            className="group relative overflow-hidden rounded-2xl border border-border bg-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald"
+            aria-label={`Open image: ${it.alt}`}
+          >
+            <img
+              src={img(it.src)}
+              alt={it.alt}
+              loading="lazy"
+              className="w-full aspect-square object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+            />
+            <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          </button>
+        ))}
+      </div>
+
+      {active && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center p-4 md:p-8 bg-black/85 backdrop-blur-sm animate-in fade-in-0 duration-200"
+          onClick={close}
+          role="dialog"
+          aria-modal="true"
+        >
+          <button
+            type="button"
+            onClick={close}
+            className="absolute top-4 right-4 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 transition"
+            aria-label="Close"
+          >
+            <X className="h-5 w-5" />
+          </button>
+          {items.length > 1 && (
+            <>
+              <button
+                type="button"
+                onClick={(e) => { e.stopPropagation(); prev(); }}
+                className="absolute left-3 md:left-6 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 transition"
+                aria-label="Previous"
+              >
+                <ChevronLeft className="h-5 w-5" />
+              </button>
+              <button
+                type="button"
+                onClick={(e) => { e.stopPropagation(); next(); }}
+                className="absolute right-3 md:right-6 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 transition"
+                aria-label="Next"
+              >
+                <ChevronRight className="h-5 w-5" />
+              </button>
+            </>
+          )}
+          <figure
+            key={openIdx}
+            className="relative max-w-6xl w-full animate-in fade-in-0 zoom-in-95 duration-300"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src={img(active.src)}
+              alt={active.alt}
+              className="w-full max-h-[82vh] object-contain rounded-xl shadow-2xl"
+            />
+            {active.caption && (
+              <figcaption className="mt-4 text-center text-sm text-white/80">
+                {active.caption}
+              </figcaption>
+            )}
+          </figure>
+        </div>
+      )}
     </>
   );
 }
