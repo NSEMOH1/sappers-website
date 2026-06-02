@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Target, Eye } from "lucide-react";
+import { Target, Eye, X, ChevronLeft, ChevronRight } from "lucide-react";
+import { useState, useEffect, useCallback } from "react";
 import site from "@/data/site.json";
 import { img } from "@/lib/asset";
 
