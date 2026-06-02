@@ -21,7 +21,7 @@ export function CTAStrip() {
         />
         <div className="relative grid md:grid-cols-[1.4fr_1fr] gap-8 items-end">
           <div>
-            <div className="eyebrow !text-gold"><span className="rule" />{site.cta.label}</div>
+            <div className="eyebrow text-gold!"><span className="rule" />{site.cta.label}</div>
             <h2 className="mt-4 text-4xl md:text-5xl text-primary-foreground">{site.cta.heading}</h2>
             <p className="mt-4 text-primary-foreground/80 max-w-xl">{site.cta.sub}</p>
           </div>

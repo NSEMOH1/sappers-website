@@ -54,7 +54,7 @@ function WhatWeDo() {
         >
           <div aria-hidden className="absolute -top-32 -right-32 h-96 w-96 rounded-full opacity-20" style={{ background: "var(--color-gold)" }} />
           <div className="relative">
-            <div className="eyebrow !text-gold"><span className="rule" />What We Care For</div>
+            <div className="eyebrow text-gold!"><span className="rule" />What We Care For</div>
             <h2 className="mt-4 text-4xl md:text-5xl max-w-2xl text-primary-foreground">The values that govern every cooperative decision.</h2>
             <div className="mt-12 grid md:grid-cols-3 gap-4">
               {site.values.map((v, i) => (

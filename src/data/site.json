@@ -116,5 +116,23 @@
     "heading": "Save with discipline. Borrow with dignity.",
     "sub": "Join thousands of personnel building a stronger financial future together.",
     "button": { "label": "Apply for Membership", "href": "https://member.sappersapi.com/" }
+  },
+  "mobileApp": {
+    "title": "Track Loans & Savings on the go with the Sappers Cooperative App",
+    "subtitle": "Manage your savings, apply for loans, track repayments, and stay connected with your cooperative — all from your phone.",
+    "features": [
+      "Instant savings & withdrawals",
+      "Loan applications in minutes",
+      "Real-time balance & history",
+      "Secure biometric login"
+    ],
+    "android": {
+      "label": "Get it on Google Play",
+      "href": "https://play.google.com/store/apps/details?id=com.sappers.app"
+    },
+    "ios": {
+      "label": "Download on the App Store",
+      "href": "https://apps.apple.com/ng/app/sappers-cooperative/id1234567890"
+    }
   }
 }

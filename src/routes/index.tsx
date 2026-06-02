@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ShieldCheck, TrendingUp, Users, Sparkles } from "lucide-react";
 import site from "@/data/site.json";
 import { img } from "@/lib/asset";
+import { MobileAppSection } from "@/components/MobileAppSection";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -26,7 +27,7 @@ function Home() {
       <section className="relative overflow-hidden">
         <div
           aria-hidden
-          className="absolute inset-x-0 top-0 h-[640px] -z-10"
+          className="absolute inset-x-0 top-0 h-160 -z-10"
           style={{ background: "var(--gradient-soft)" }}
         />
         <div
@@ -87,7 +88,7 @@ function Home() {
               <img
                 src={img(site.leadership.president.image)}
                 alt={site.leadership.president.name}
-                className="w-full aspect-[4/5] object-cover"
+                className="w-full aspect-4/5 object-cover"
               />
               <div className="absolute top-4 left-4 chip bg-background/90">
                 <span className="h-1.5 w-1.5 rounded-full bg-gold" />
@@ -148,6 +149,8 @@ function Home() {
         </div>
       </section>
 
+      <MobileAppSection />
+
       {/* LEADERSHIP */}
       <section className="container-x py-20 md:py-28">
         <div className="eyebrow"><span className="rule" />Command & Leadership</div>
@@ -156,7 +159,7 @@ function Home() {
           {[site.leadership.commander, site.leadership.president, site.leadership.operationsManager].map((p) => (
             <article key={p.name} className="group rounded-3xl overflow-hidden bg-card border border-border" style={{ boxShadow: "var(--shadow-soft)" }}>
               <div className="overflow-hidden">
-                <img src={img(p.image)} alt={p.name} className="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" />
+                <img src={img(p.image)} alt={p.name} className="w-full aspect-4/5 object-cover transition-transform duration-700 group-hover:scale-105" />
               </div>
               <div className="p-6">
                 <div className="text-[10px] uppercase tracking-[0.2em] text-emerald font-semibold">{p.role}</div>

@@ -47,7 +47,7 @@ function Contact() {
                 </div>
                 <div className="min-w-0">
                   <div className="text-[11px] uppercase tracking-wider text-muted-foreground font-medium">{item.label}</div>
-                  <div className="mt-1 font-display text-base font-semibold break-words">{item.value}</div>
+                  <div className="mt-1 font-display text-base font-semibold wrap-break-word">{item.value}</div>
                 </div>
               </div>
             );
@@ -91,7 +91,7 @@ function Contact() {
           <iframe
             title="Sappers Cooperative location"
             src="https://maps.google.com/maps?q=HQNAE%20Sappers%20cooperative%20multipurpose%20society%20bonny%20camp%20Victoria%20Island%20Lagos&t=m&z=14&output=embed&iwloc=near"
-            className="w-full h-[420px]"
+            className="w-full h-105"
             loading="lazy"
           />
         </div>

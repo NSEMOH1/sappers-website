@@ -46,7 +46,7 @@ function About() {
             <div className="grid h-12 w-12 place-items-center rounded-2xl bg-gold/20 text-gold">
               <Eye className="h-5 w-5" />
             </div>
-            <div className="eyebrow !text-gold mt-5"><span className="rule" />Our Vision</div>
+            <div className="eyebrow text-gold! mt-5"><span className="rule" />Our Vision</div>
             <p className="mt-3 font-display text-2xl leading-snug text-primary-foreground">{site.about.vision}</p>
           </div>
         </div>
@@ -59,7 +59,7 @@ function About() {
             <img
               src={img(site.leadership.commander.image)}
               alt={site.leadership.commander.name}
-              className="w-full max-w-md aspect-[4/5] object-cover mx-auto rounded-3xl border border-border"
+              className="w-full max-w-md aspect-4/5 object-cover mx-auto rounded-3xl border border-border"
               style={{ boxShadow: "var(--shadow-lift)" }}
             />
           </div>
@@ -84,7 +84,7 @@ function About() {
           {site.pastPresidents.map((p) => (
             <article key={p.name} className="group">
               <div className="overflow-hidden rounded-2xl bg-secondary border border-border">
-                <img src={img(p.image)} alt={p.name} className="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" />
+                <img src={img(p.image)} alt={p.name} className="w-full aspect-4/5 object-cover transition-transform duration-700 group-hover:scale-105" />
               </div>
               <div className="mt-3">
                 <div className="font-display text-base font-semibold leading-tight">{p.name}</div>
@@ -174,14 +174,14 @@ function ZoomGrid({ items, className = "" }: { items: ZoomItem[]; className?: st
               loading="lazy"
               className="w-full aspect-square object-cover transition-transform duration-500 ease-out group-hover:scale-110"
             />
-            <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+            <span className="pointer-events-none absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </button>
         ))}
       </div>
 
       {active && (
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center p-4 md:p-8 bg-black/85 backdrop-blur-sm animate-in fade-in-0 duration-200"
+          className="fixed inset-0 z-60 flex items-center justify-center p-4 md:p-8 bg-black/85 backdrop-blur-sm animate-in fade-in-0 duration-200"
           onClick={close}
           role="dialog"
           aria-modal="true"
